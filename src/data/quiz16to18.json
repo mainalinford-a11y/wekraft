@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "question": "You notice that local farmers are working hard but struggling to get fair prices for their crops. What is your move?",
+    "options": [
+      { "key": "A", "text": "Develop a digital marketplace or price-tracking app to bypass middle-men.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Design a high-end brand and packaging to sell the produce as \"Premium\" to city shops.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Organize a Farmers' Cooperative to negotiate better deals as a powerful group.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Research international trade laws and agricultural history to write a policy proposal.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Create a sustainable \"Waste-to-Fertilizer\" business to lower the farmers' costs.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "If you were offered a full scholarship for any of these paths, which one feels like \"home\"?",
+    "options": [
+      { "key": "A", "text": "Theoretical Physics or Advanced Data Science.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Fine Arts, Cinematography, or Architectural Design.", "weights": { "A": 1 } },
+      { "key": "C", "text": "International Relations, Law, or Public Administration.", "weights": { "L": 1 } },
+      { "key": "D", "text": "African Literature, Archaeology, or Sociology.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Entrepreneurship and Sustainable Development.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Your town is facing a severe water shortage. What do you propose?",
+    "options": [
+      { "key": "A", "text": "A smart-grid sensor system that detects leaks and manages water flow automatically.", "weights": { "S": 1 } },
+      { "key": "B", "text": "A visual awareness campaign using street art and film to change how people use water.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Leading a youth committee to manage fair distribution of water trucks.", "weights": { "L": 1 } },
+      { "key": "D", "text": "A deep-dive study into the town’s groundwater history to find new drilling sites.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Pitching an affordable \"Atmospheric Water Generator\" to investors.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "A big tech company wants to test a new facial recognition system in your school. How do you respond?",
+    "options": [
+      { "key": "A", "text": "Analyze the code and hardware to check privacy and accuracy risks.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Create a documentary showing the human side of being watched.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Lead the student council to vote on whether the school should accept the deal.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Write a legal and ethical essay on the right to privacy.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Suggest an alternative opt-in system that rewards participants.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "You want to earn money during the holidays. What do you start?",
+    "options": [
+      { "key": "A", "text": "A repair service for smartphones, laptops, and solar inverters.", "weights": { "S": 1 } },
+      { "key": "B", "text": "A content creation agency for local businesses.", "weights": { "A": 1 } },
+      { "key": "C", "text": "A professional events management service.", "weights": { "L": 1 } },
+      { "key": "D", "text": "A tutoring center for younger students.", "weights": { "K": 1 } },
+      { "key": "E", "text": "A Circular Economy shop that upcycles old goods.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "You are representing your country at an All-Africa Youth Summit. What is your speech about?",
+    "options": [
+      { "key": "A", "text": "How AI and Robotics will leapfrog African industry.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Using the Creative Arts to unite the continent.", "weights": { "A": 1 } },
+      { "key": "C", "text": "The importance of transparent governance and youth in parliament.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Decolonizing education and honoring indigenous knowledge.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Why Africa should lead Green Energy and Climate Tech.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Your family has a small shop or land. What is your vision for its future?",
+    "options": [
+      { "key": "A", "text": "Automate operations using modern tools and software.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Turn it into an Experience Center or cultural landmark.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Expand it into a franchise creating many jobs.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Document the family’s journey and business history.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Pivot the business to solve a modern problem like clean energy.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Students are feeling burnt out. How do you help?",
+    "options": [
+      { "key": "A", "text": "Build an anonymous Wellness App with support resources.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Organize a Poetry Slam or Open Mic for expression.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Advocate to the school board for Mental Health Days.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Research exam stress effects and present to teachers.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Design a Peaceful Garden using sustainable materials.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "You are tasked with preserving your local language. What do you do?",
+    "options": [
+      { "key": "A", "text": "Create a language-learning bot or keyboard for local scripts.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Produce a music album or film in that language.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Launch mentorship where elders teach the youth.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Write a dictionary or grammar book for the language.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Start a clothing brand featuring language quotes.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "You are given a budget to improve your school. What is your priority?",
+    "options": [
+      { "key": "A", "text": "A high-speed computer lab and 3D printing workshop.", "weights": { "S": 1 } },
+      { "key": "B", "text": "A modern performing arts theater and media studio.", "weights": { "A": 1 } },
+      { "key": "C", "text": "A Student Innovation Hub for pitching projects.", "weights": { "L": 1 } },
+      { "key": "D", "text": "A world-class library with digital research access.", "weights": { "K": 1 } },
+      { "key": "E", "text": "A self-sustaining solar farm and hydroponic garden.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "You are at a dinner with top CEOs. How do you spend the night?",
+    "options": [
+      { "key": "A", "text": "Ask tech CEOs about 6G and blockchain in Africa.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Talk to designers about bringing African aesthetics to the world.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Learn how leaders keep thousands motivated.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Discuss philosophical and historical roots of African leadership.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Pitch your latest business idea to anyone who will listen.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "People are worried that AI will take away jobs. What is your perspective?",
+    "options": [
+      { "key": "A", "text": "I will be the one building and controlling AI systems.", "weights": { "S": 1 } },
+      { "key": "B", "text": "AI can't replace human creativity; use it to make better art.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Create laws and safety nets to protect workers.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Study how AI changes human behavior and society.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Use AI as a tool to solve problems faster than before.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "A local river has been polluted by waste. What is your long-term plan?",
+    "options": [
+      { "key": "A", "text": "Design a filtration system using local materials and sensors.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Create a \"Save the River\" mural and social campaign.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Lead a multi-village cleanup day and lobby factories.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Study the river biology to see which species were lost.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Start a recycling business that collects plastics from the river.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "You are invited to speak at the United Nations. What is your core message?",
+    "options": [
+      { "key": "A", "text": "Digital equality is the new human right.", "weights": { "S": 1 } },
+      { "key": "B", "text": "African Culture is the world's greatest untapped soft power.", "weights": { "A": 1 } },
+      { "key": "C", "text": "The world needs a new model of collaborative leadership.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Truth and Education build lasting peace.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Sustainability must be profitable to save the planet.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "When you look back on your life at age 80, what do you want to be remembered for?",
+    "options": [
+      { "key": "A", "text": "Built the systems that powered the continent.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Inspired millions through beauty and creativity.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Led our people through difficult times with wisdom.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Taught us who we are and where we came from.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Solved problems that no one else could fix.", "weights": { "N": 1 } }
+    ]
+  }
+]

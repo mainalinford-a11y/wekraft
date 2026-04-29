@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "question": "Your mother sends you to the duka/shop with a list and a fixed amount of money. The prices have gone up! What do you do?",
+    "options": [
+      { "key": "A", "text": "You sit down and calculate exactly which items to leave out so you don't overspend.", "weights": { "S": 1 } },
+      { "key": "B", "text": "You negotiate with the shopkeeper, using your best manners to get a small discount.", "weights": { "L": 1 } },
+      { "key": "C", "text": "You check the labels and dates to see which brand is the best quality for the family.", "weights": { "K": 1 } },
+      { "key": "D", "text": "You notice the beautiful way the shopkeeper has stacked the fruit and think of how to draw it.", "weights": { "A": 1 } }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "The solar lamp in your house stops working after a cloudy day. What is your first reaction?",
+    "options": [
+      { "key": "A", "text": "You open the battery cover to see if the wires are loose or if it needs cleaning.", "weights": { "S": 1 } },
+      { "key": "B", "text": "You explain to your siblings how solar energy works using what you learned in class.", "weights": { "K": 1 } },
+      { "key": "C", "text": "You take charge and find the candles and matches so the house isn't in the dark.", "weights": { "L": 1 } },
+      { "key": "D", "text": "You use the dim light to tell a spooky and exciting story to your cousins.", "weights": { "A": 1 } }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "There is a big argument at school about whether students should wear uniforms. How do you join in?",
+    "options": [
+      { "key": "A", "text": "You stand up and give three clear reasons why uniforms help or hurt.", "weights": { "K": 1 } },
+      { "key": "B", "text": "You try to find a solution that makes both the teachers and students happy.", "weights": { "L": 1 } },
+      { "key": "C", "text": "You design a 'new look' uniform in your notebook that is more comfortable and colorful.", "weights": { "A": 1 } },
+      { "key": "D", "text": "You look at the costs and data of how much uniforms cost families every year.", "weights": { "S": 1 } }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "You notice a neighbor's goat or the school dog looks weak and isn't eating. What do you do?",
+    "options": [
+      { "key": "A", "text": "You check the animal's eyes and coat and try to remember what medicine the elders use.", "weights": { "N": 1 } },
+      { "key": "B", "text": "You organize a group of friends to bring the animal water and shade.", "weights": { "L": 1 } },
+      { "key": "C", "text": "You go to the library or ask a teacher to find out what common illnesses affect animals.", "weights": { "K": 1 } },
+      { "key": "D", "text": "You feel very sad for the animal and write a poem or song about it.", "weights": { "A": 1 } }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Your team is losing a game during break time. What is your role?",
+    "options": [
+      { "key": "A", "text": "You call a 'time-out' to change the positions of the players to defend better.", "weights": { "L": 1 } },
+      { "key": "B", "text": "You analyze the other team’s movements to find their weakness.", "weights": { "S": 1 } },
+      { "key": "C", "text": "You keep cheering loudly and dancing to keep the team’s spirit high.", "weights": { "A": 1 } },
+      { "key": "D", "text": "You keep track of the score and the time remaining very strictly.", "weights": { "K": 1 } }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "The heavy rains have washed away some of the soil in the school garden. How do you help?",
+    "options": [
+      { "key": "A", "text": "You build a small stone wall or 'terrace' to stop the water from taking more soil.", "weights": { "N": 1 } },
+      { "key": "B", "text": "You calculate how much seed was lost and how much more you need to replant.", "weights": { "S": 1 } },
+      { "key": "C", "text": "You organize the 'Environment Club' to come and help on Saturday.", "weights": { "L": 1 } },
+      { "key": "D", "text": "You observe the new patterns the water made in the mud and find them beautiful.", "weights": { "A": 1 } }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Your cousin is getting married! The whole village is busy. Where are you found?",
+    "options": [
+      { "key": "A", "text": "You are helping the Aunties arrange the kitenge/fabrics and flowers perfectly.", "weights": { "A": 1 } },
+      { "key": "B", "text": "You are in charge of the younger children, making sure they wash their hands and eat.", "weights": { "L": 1 } },
+      { "key": "C", "text": "You are curious about the history of the traditional songs being sung.", "weights": { "K": 1 } },
+      { "key": "D", "text": "You are helping the men set up the sound system or the cooking fires.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "A wooden chair in the classroom breaks. What do you do?",
+    "options": [
+      { "key": "A", "text": "You find some nails and a hammer and try to fix the leg yourself.", "weights": { "N": 1 } },
+      { "key": "B", "text": "You look at the break to see if it was a 'stress fracture' and why it happened.", "weights": { "S": 1 } },
+      { "key": "C", "text": "You tell everyone to stay away so nobody gets hurt and report it to the headteacher.", "weights": { "L": 1 } },
+      { "key": "D", "text": "You imagine how to turn the broken wood into a piece of art or a toy.", "weights": { "A": 1 } }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "A new book about African History arrives. What do you do?",
+    "options": [
+      { "key": "A", "text": "You read it from cover to cover and tell everyone the facts you learned.", "weights": { "K": 1 } },
+      { "key": "B", "text": "You look at the maps and diagrams to see how the borders changed over time.", "weights": { "S": 1 } },
+      { "key": "C", "text": "You suggest that the class acts out a scene from the book.", "weights": { "A": 1 } },
+      { "key": "D", "text": "You ask the teacher if you can start a 'Reading Club' for this book.", "weights": { "L": 1 } }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "It is 'Umuganda' or community cleaning day. What is your job?",
+    "options": [
+      { "key": "A", "text": "You are at the front, showing others which area needs the most work.", "weights": { "L": 1 } },
+      { "key": "B", "text": "You are identifying which plants are weeds and which are useful herbs.", "weights": { "N": 1 } },
+      { "key": "C", "text": "You are thinking of a faster way to move the trash using a simple machine.", "weights": { "S": 1 } },
+      { "key": "D", "text": "You are writing down a list of everything that was achieved for the school news.", "weights": { "K": 1 } }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "You and your best friend want to send notes that no one else can read. What do you do?",
+    "options": [
+      { "key": "A", "text": "You create a mathematical code where 'A=1, B=2' or use a grid.", "weights": { "S": 1 } },
+      { "key": "B", "text": "You create a new 'slang' or language based on old words you heard.", "weights": { "K": 1 } },
+      { "key": "C", "text": "You use symbols and drawings to represent different words.", "weights": { "A": 1 } },
+      { "key": "D", "text": "You decide who 'needs to know' the code and keep it organized.", "weights": { "L": 1 } }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "If you had your own stall at the market, what would it look like?",
+    "options": [
+      { "key": "A", "text": "It would have the most creative and colorful display that people can see from far away.", "weights": { "A": 1 } },
+      { "key": "B", "text": "It would be the most organized stall with a clear book for every sale.", "weights": { "S": 1 } },
+      { "key": "C", "text": "It would be a place where people gather to talk and get advice.", "weights": { "L": 1 } },
+      { "key": "D", "text": "It would sell things you grew yourself or made from the land.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "You are going on a bus trip to a National Park or a City. What do you take?",
+    "options": [
+      { "key": "A", "text": "A notebook to record the names of every animal or building you see.", "weights": { "K": 1 } },
+      { "key": "B", "text": "A camera or a sketchbook to capture the view.", "weights": { "A": 1 } },
+      { "key": "C", "text": "A watch and a map to make sure the bus stays on time and doesn't get lost.", "weights": { "S": 1 } },
+      { "key": "D", "text": "Extra snacks and water to share with those who forgot theirs.", "weights": { "L": 1 } }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Your grandfather is telling a story about how things were before the internet. What do you ask?",
+    "options": [
+      { "key": "A", "text": "'How did the signals travel through the air without wires back then?'", "weights": { "S": 1 } },
+      { "key": "B", "text": "'What were the names of the leaders and what happened in the great wars?'", "weights": { "K": 1 } },
+      { "key": "C", "text": "'Can you teach me the songs you used to dance to?'", "weights": { "A": 1 } },
+      { "key": "D", "text": "'How did the community work together to build the first school here?'", "weights": { "L": 1 } }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "You want to help your village or city when you grow up. How?",
+    "options": [
+      { "key": "A", "text": "By inventing a new way to get clean water or cheap electricity.", "weights": { "S": 1 } },
+      { "key": "B", "text": "By becoming a doctor or a lawyer to fight for people's rights.", "weights": { "L": 1 } },
+      { "key": "C", "text": "By writing books or making films that show the world how great Africa is.", "weights": { "A": 1 } },
+      { "key": "D", "text": "By teaching the next generation and keeping our history alive.", "weights": { "K": 1 } }
+    ]
+  }
+]

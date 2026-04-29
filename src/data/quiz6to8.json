@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "question": "You arrive at school early. What do you do first?",
+    "options": [
+      { "key": "A", "text": "Help the teacher organize the desks and welcome friends.", "weights": { "L": 1 } },
+      { "key": "B", "text": "Open a book and look at the pictures or words.", "weights": { "K": 1 } },
+      { "key": "C", "text": "Count how many steps it takes to get to your classroom.", "weights": { "S": 1 } },
+      { "key": "D", "text": "Draw a pattern in the dust or on a piece of paper.", "weights": { "A": 1 } }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "An old radio at home is broken. What do you want to do?",
+    "options": [
+      { "key": "A", "text": "Take it apart to see the wires and batteries inside.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Make up a story about who used to own the radio.", "weights": { "K": 1 } },
+      { "key": "C", "text": "Try to fix it using tools or tape.", "weights": { "N": 1 } },
+      { "key": "D", "text": "Use it as a drum to make a new beat.", "weights": { "A": 1 } }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "It starts to rain heavily on the tin roof. What do you notice?",
+    "options": [
+      { "key": "A", "text": "The rhythm the raindrops make—it sounds like a song!", "weights": { "A": 1 } },
+      { "key": "B", "text": "How the water flows into the garden to help the maize grow.", "weights": { "N": 1 } },
+      { "key": "C", "text": "Why the clouds turned grey and where the lightning comes from.", "weights": { "S": 1 } },
+      { "key": "D", "text": "You gather your siblings to play a safe game inside.", "weights": { "L": 1 } }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "You go to the market with your Mama. She asks for your help. What do you do?",
+    "options": [
+      { "key": "A", "text": "Calculate the change and check the prices of tomatoes.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Carry the heavy bags because you are strong and active.", "weights": { "N": 1 } },
+      { "key": "C", "text": "Negotiate with the stall owners and greet everyone.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Describe the beautiful colors and smells to someone later.", "weights": { "K": 1 } }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "The teacher says the class will put on a show. What is your job?",
+    "options": [
+      { "key": "A", "text": "Write the script or memorize the long poems.", "weights": { "K": 1 } },
+      { "key": "B", "text": "Be the lead actor or the director telling people where to stand.", "weights": { "L": 1 } },
+      { "key": "C", "text": "Make the costumes or paint the background.", "weights": { "A": 1 } },
+      { "key": "D", "text": "Set up the lights and the sound system.", "weights": { "S": 1 } }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "You are playing outside and there is a disagreement about the rules of a game.",
+    "options": [
+      { "key": "A", "text": "You step in to settle the argument and make peace.", "weights": { "L": 1 } },
+      { "key": "B", "text": "You explain the 'official' rules you read or heard before.", "weights": { "K": 1 } },
+      { "key": "C", "text": "You suggest a completely new, creative game to play.", "weights": { "A": 1 } },
+      { "key": "D", "text": "You start building a 'fort' or a 'house' out of sticks while they talk.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "It is time to prepare supper. How do you help?",
+    "options": [
+      { "key": "A", "text": "You precisely measure the water and the flour for the Ugali/Pap.", "weights": { "S": 1 } },
+      { "key": "B", "text": "You sing songs or tell jokes to keep everyone happy while they cook.", "weights": { "A": 1 } },
+      { "key": "C", "text": "You go to the garden to pick the freshest greens.", "weights": { "N": 1 } },
+      { "key": "D", "text": "You make sure everyone has a plate and a place to sit.", "weights": { "L": 1 } }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Someone in the family gets a new smartphone. What is the first thing you want to do?",
+    "options": [
+      { "key": "A", "text": "Figure out how the settings and the buttons work.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Find where the 'Notes' or 'Books' are to read something.", "weights": { "K": 1 } },
+      { "key": "C", "text": "Use the camera to take artistic photos of the yard.", "weights": { "A": 1 } },
+      { "key": "D", "text": "Teach your grandmother how to use it.", "weights": { "L": 1 } }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "You see a strange insect in the school garden. What do you do?",
+    "options": [
+      { "key": "A", "text": "Watch it closely to see how many legs it has and how it moves.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Gently pick it up and move it to a safe leaf.", "weights": { "N": 1 } },
+      { "key": "C", "text": "Run to tell your friends all about the 'Monster' you found.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Try to find a book in the library that tells you the insect's name.", "weights": { "K": 1 } }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "You have a free afternoon with no chores. What is your choice?",
+    "options": [
+      { "key": "A", "text": "Building a wire car or a dollhouse from scrap materials.", "weights": { "N": 1 } },
+      { "key": "B", "text": "Practicing a dance you saw on TV or at a wedding.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Solving a difficult puzzle or playing a strategy game like Mancala.", "weights": { "S": 1 } },
+      { "key": "D", "text": "Writing a letter or a story to a relative.", "weights": { "K": 1 } }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "The teacher needs someone to look after the class while they are away for a minute.",
+    "options": [
+      { "key": "A", "text": "You volunteer to keep order and make sure everyone is quiet.", "weights": { "L": 1 } },
+      { "key": "B", "text": "You help a friend who is struggling with their homework.", "weights": { "K": 1 } },
+      { "key": "C", "text": "You clean the chalkboard and organize the chalk by color.", "weights": { "S": 1 } },
+      { "key": "D", "text": "You draw a funny picture on the board to make everyone laugh.", "weights": { "A": 1 } }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "You are walking to a nearby village or shop. What catches your eye?",
+    "options": [
+      { "key": "A", "text": "The different types of trees and birds along the path.", "weights": { "N": 1 } },
+      { "key": "B", "text": "The way the road is built and how the bridges stay up.", "weights": { "S": 1 } },
+      { "key": "C", "text": "Thinking about the history of this place and the elders' stories.", "weights": { "K": 1 } },
+      { "key": "D", "text": "Leading the way and making sure no one gets left behind.", "weights": { "L": 1 } }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "You want to make a gift for your friend's birthday. What do you make?",
+    "options": [
+      { "key": "A", "text": "A hand-made card with a long, thoughtful message.", "weights": { "K": 1 } },
+      { "key": "B", "text": "A beaded bracelet or a beautiful painting.", "weights": { "A": 1 } },
+      { "key": "C", "text": "A small wooden toy or a woven basket.", "weights": { "N": 1 } },
+      { "key": "D", "text": "A 'coupon' for a free lesson where you teach them a skill you have.", "weights": { "L": 1 } }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "You have to choose a project for the school fair. What do you choose?",
+    "options": [
+      { "key": "A", "text": "Showing how a solar panel can light up a bulb.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Explaining how different plants can be used for medicine.", "weights": { "N": 1 } },
+      { "key": "C", "text": "Presenting a speech about how to stop bullying in school.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Performing a traditional song with homemade instruments.", "weights": { "A": 1 } }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "When you close your eyes and think about being an adult, what do you see?",
+    "options": [
+      { "key": "A", "text": "Being a pilot or an engineer building big things.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Being a teacher, a lawyer, or a writer.", "weights": { "K": 1 } },
+      { "key": "C", "text": "Being a doctor, a captain, or a community leader.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Being a world-famous artist, musician, or designer.", "weights": { "A": 1 } }
+    ]
+  }
+]

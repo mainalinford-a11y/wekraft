@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "question": "A local market is struggling because people can’t find where the stalls are. What is your solution?",
+    "options": [
+      { "key": "A", "text": "Build a simple website or app with a map and list of prices.", "weights": { "S": 1 } },
+      { "key": "B", "text": "Design a series of beautiful, colorful signs that reflect the village’s culture.", "weights": { "A": 1 } },
+      { "key": "C", "text": "Organize a meeting with the stall owners to create a better layout and system.", "weights": { "L": 1 } },
+      { "key": "D", "text": "Research the history of the market to write a story that attracts tourists.", "weights": { "K": 1 } },
+      { "key": "E", "text": "Create a \"zero-waste\" plan for the market to make it the cleanest in the region.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "The lights go out while everyone is studying for exams. How do you react?",
+    "options": [
+      { "key": "A", "text": "You try to figure out if it’s a blown fuse or a grid problem and how to fix it.", "weights": { "S": 1 } },
+      { "key": "B", "text": "You organize a \"study circle\" by candlelight so no one falls behind.", "weights": { "L": 1 } },
+      { "key": "C", "text": "You use the darkness to practice your poetry or song lyrics in your head.", "weights": { "A": 1 } },
+      { "key": "D", "text": "You sit quietly and use the time to memorize the facts you just read.", "weights": { "K": 1 } },
+      { "key": "E", "text": "You start sketching a design for a cheap, DIY solar-powered reading lamp.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "A famous person visits your school. Who do you want to talk to the most?",
+    "options": [
+      { "key": "A", "text": "The software engineer who built a pan-African payment app.", "weights": { "S": 1 } },
+      { "key": "B", "text": "The filmmaker whose movies are winning international awards.", "weights": { "A": 1 } },
+      { "key": "C", "text": "The diplomat who negotiates peace and trade between countries.", "weights": { "L": 1 } },
+      { "key": "D", "text": "The professor who discovered a lost ancient African kingdom.", "weights": { "K": 1 } },
+      { "key": "E", "text": "The entrepreneur who turned recycled plastic into affordable bricks.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "You see a lot of \"fake news\" spreading on WhatsApp in your neighborhood. What do you do?",
+    "options": [
+      { "key": "A", "text": "You create a \"Fact-Check\" group and find the original sources of information.", "weights": { "K": 1 } },
+      { "key": "B", "text": "You make a funny, viral video explaining why people shouldn't believe everything they read.", "weights": { "A": 1 } },
+      { "key": "C", "text": "You talk to the elders and youth leaders to establish a \"Community Truth\" protocol.", "weights": { "L": 1 } },
+      { "key": "D", "text": "You look into how the algorithms work to understand why this news is spreading.", "weights": { "S": 1 } },
+      { "key": "E", "text": "You think of a new business idea for a \"Verified Local News\" service.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Your teacher gives you a free week to work on anything. What do you choose?",
+    "options": [
+      { "key": "A", "text": "Writing a 20-page research paper on the impact of the Great Green Wall.", "weights": { "K": 1 } },
+      { "key": "B", "text": "Coding a basic game that teaches younger kids about hygiene or math.", "weights": { "S": 1 } },
+      { "key": "C", "text": "Directing a short play about the struggles and triumphs of your generation.", "weights": { "A": 1 } },
+      { "key": "D", "text": "Launching a \"Mentorship Program\" where older students help younger ones.", "weights": { "L": 1 } },
+      { "key": "E", "text": "Building an irrigation model that uses less water for the school farm.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Your parents are away, and the house needs to be managed for a weekend. What is your style?",
+    "options": [
+      { "key": "A", "text": "You create a strict schedule for chores, meals, and study time for everyone.", "weights": { "L": 1 } },
+      { "key": "B", "text": "You find a more efficient way to do the laundry or cleaning using \"hacks.\"", "weights": { "S": 1 } },
+      { "key": "C", "text": "You spend the extra time deep-cleaning and re-decorating the living room.", "weights": { "A": 1 } },
+      { "key": "D", "text": "You spend the quiet time reading ahead in your textbooks for next term.", "weights": { "K": 1 } },
+      { "key": "E", "text": "You try to cook a new, complex dish using only the ingredients already in the kitchen.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Your community is hosting a large festival. How are you involved?",
+    "options": [
+      { "key": "A", "text": "You are on stage performing, dancing, or managing the sound and visuals.", "weights": { "A": 1 } },
+      { "key": "B", "text": "You are the \"Head of Logistics,\" making sure the food and chairs arrive on time.", "weights": { "L": 1 } },
+      { "key": "C", "text": "You are the official \"Documentarian,\" taking photos and writing the report.", "weights": { "K": 1 } },
+      { "key": "D", "text": "You are managing the digital ticketing or the power generators.", "weights": { "S": 1 } },
+      { "key": "E", "text": "You set up a small stall to sell something you’ve made or grown.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Your school gets its first set of high-quality tablets. What is the first thing you do?",
+    "options": [
+      { "key": "A", "text": "You check the specs (RAM, Storage, Processor) to see what they can handle.", "weights": { "S": 1 } },
+      { "key": "B", "text": "You look for apps that help you learn new languages or complex theories.", "weights": { "K": 1 } },
+      { "key": "C", "text": "You download a graphic design or music production app.", "weights": { "A": 1 } },
+      { "key": "D", "text": "You volunteer to be the \"Student Tech Lead\" to help others use them properly.", "weights": { "L": 1 } },
+      { "key": "E", "text": "You think about how these tablets could be used to solve a local problem.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "There is a lot of smoke and pollution coming from a nearby factory. What do you do?",
+    "options": [
+      { "key": "A", "text": "You collect samples and do a \"science experiment\" to show the pollution levels.", "weights": { "S": 1 } },
+      { "key": "B", "text": "You write a powerful letter to the newspaper or the local government.", "weights": { "K": 1 } },
+      { "key": "C", "text": "You paint a mural or create a poster campaign to raise awareness.", "weights": { "A": 1 } },
+      { "key": "D", "text": "You organize a peaceful protest or a petition in your community.", "weights": { "L": 1 } },
+      { "key": "E", "text": "You research how factories in other countries filter their smoke and suggest it.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "You have a Saturday with no school and no work. Where are you?",
+    "options": [
+      { "key": "A", "text": "In a quiet corner with a thick book or writing in your journal.", "weights": { "K": 1 } },
+      { "key": "B", "text": "Tinkering with a broken radio, a bike, or an old computer.", "weights": { "S": 1 } },
+      { "key": "C", "text": "At a youth center, organizing a sports tournament or a debate.", "weights": { "L": 1 } },
+      { "key": "D", "text": "In a studio, a garage, or outside, painting, singing, or taking photos.", "weights": { "A": 1 } },
+      { "key": "E", "text": "Trying to figure out a \"side-hustle\" like selling eggs or fixing phones.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "A student from another country joins your class. How do you welcome them?",
+    "options": [
+      { "key": "A", "text": "You ask them dozens of questions about their country’s history and politics.", "weights": { "K": 1 } },
+      { "key": "B", "text": "You show them how to use the local apps and tech services.", "weights": { "S": 1 } },
+      { "key": "C", "text": "You invite them to join your group and introduce them to everyone.", "weights": { "L": 1 } },
+      { "key": "D", "text": "You teach them a traditional dance or take them to a local art gallery.", "weights": { "A": 1 } },
+      { "key": "E", "text": "You discuss the differences in how their country solves common problems.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "If you could invent one thing to help Africa, what would it be?",
+    "options": [
+      { "key": "A", "text": "A new, ultra-fast way to process and store data for schools.", "weights": { "S": 1 } },
+      { "key": "B", "text": "A universal translator that allows all African languages to be understood easily.", "weights": { "K": 1 } },
+      { "key": "C", "text": "A platform that connects every African artist to the world market.", "weights": { "A": 1 } },
+      { "key": "D", "text": "A system that ensures every village has a fair and honest leader.", "weights": { "L": 1 } },
+      { "key": "E", "text": "A machine that turns desert sand into fertile soil for farming.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "You are struggling with a very hard topic in school. How do you handle it?",
+    "options": [
+      { "key": "A", "text": "You watch YouTube tutorials or read extra books until you \"crack the code.\"", "weights": { "S": 1 } },
+      { "key": "B", "text": "You ask the smartest student in class to explain it to you in a new way.", "weights": { "K": 1 } },
+      { "key": "C", "text": "You form a \"Study Group\" so you can all learn it together.", "weights": { "L": 1 } },
+      { "key": "D", "text": "You draw a \"Mind Map\" or a visual diagram to help you see the logic.", "weights": { "A": 1 } },
+      { "key": "E", "text": "You try to find a real-world use for the topic to make it interesting.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "You are given a small piece of land to manage. What do you do?",
+    "options": [
+      { "key": "A", "text": "You use sensors or a strict water-timing system to maximize growth.", "weights": { "S": 1 } },
+      { "key": "B", "text": "You plant a wide variety of local, traditional herbs and record their uses.", "weights": { "K": 1 } },
+      { "key": "C", "text": "You turn it into a \"Teaching Garden\" for younger children.", "weights": { "L": 1 } },
+      { "key": "D", "text": "You design the garden to be a beautiful, peaceful place with benches and art.", "weights": { "A": 1 } },
+      { "key": "E", "text": "You focus on growing high-value crops to sell at the market.", "weights": { "N": 1 } }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "It is 10 years in the future. You are successful. What are you doing?",
+    "options": [
+      { "key": "A", "text": "Running a massive tech company that provides internet to everyone.", "weights": { "S": 2 } },
+      { "key": "B", "text": "Writing the \"Great African Novel\" or a definitive history book.", "weights": { "K": 2 } },
+      { "key": "C", "text": "Serving as a Minister or a CEO, leading thousands of people.", "weights": { "L": 2 } },
+      { "key": "D", "text": "Being a world-renowned Creative Director or Performer.", "weights": { "A": 2 } },
+      { "key": "E", "text": "Being a Serial Entrepreneur, starting businesses that solve social problems.", "weights": { "N": 2 } }
+    ]
+  }
+]
